@@ -97,12 +97,13 @@ Cloudflare Workers.
 
 ```bash
 cd plugin
-PLUGIN_URL=https://qr.example.com/ npm run deploy
+PLUGIN_URL=https://plugins.example.com/qr-code/ npm run deploy
 ```
 
 `PLUGIN_URL` is the `https` address the page is served from, outside
-`obelism.studio`; the build writes it into `manifest.json`. To build against
-a local Content, run `npm run dev` and point the plugin's URL in develop at
+`obelism.studio`; it may have a path and must end with `/`. The build writes
+it into `manifest.json`. To build against a local Content, run `npm run dev`
+and point the plugin's URL in develop at
 `http://localhost:5173/?content=http://localhost:8789` (only the dev server
 takes `?content=`).
 
